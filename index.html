@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صدقة جارية - المرحومة منال ماهر</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c5e43;
+            --secondary-color: #1e3f2d;
+            --accent-color: #d4af37;
+            --bg-color: #faf8f5;
+            --card-bg: #ffffff;
+            --text-dark: #333333;
+            --text-light: #666666;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 1.8;
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 30px;
+            padding: 20px;
+        }
+
+        .decorative-border {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--accent-color), transparent);
+            margin: 15px auto;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .sub-title {
+            color: var(--accent-color);
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .intro-text {
+            color: var(--text-light);
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+            margin-bottom: 25px;
+            border: 1px solid rgba(44, 94, 67, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+        }
+
+        .counter-title {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .counter-display {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin: 10px 0;
+            font-feature-settings: "tnum";
+        }
+
+        .btn-click {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(44, 94, 67, 0.25);
+            transition: all 0.2s ease;
+            width: 80%;
+            max-width: 300px;
+            margin-top: 10px;
+        }
+
+        .btn-click:active {
+            transform: scale(0.95);
+            background-color: var(--secondary-color);
+        }
+
+        .btn-reset {
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            cursor: pointer;
+            margin-top: 15px;
+            text-decoration: underline;
+        }
+
+        .dua-box {
+            min-height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            color: var(--secondary-color);
+            font-weight: 500;
+            margin-bottom: 20px;
+            padding: 0 10px;
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            padding: 10px 25px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        .share-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .btn-share {
+            padding: 10px 20px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
+        }
+
+        .btn-share:hover {
+            opacity: 0.9;
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+        }
+
+        .btn-copy {
+            background-color: #eaeaea;
+            color: #333;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px 0;
+            font-size: 0.85rem;
+            color: var(--text-light);
+            border-top: 1px solid rgba(0,0,0,0.05);
+            width: 100%;
+            text-align: center;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .pulse-effect {
+            animation: pulse 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>صدقة جارية</h1>
+            <div class="sub-title">للمرحومة بإذن الله: منال ماهر</div>
+            <div class="decorative-border"></div>
+            <p class="intro-text">اللهم اجعل كل تسبيحة واستغفار في هذا الموقع نوراً لقبرها ومغفرة لذنوبها ورفعة لدرجاتها في الجنة.</p>
+        </header>
+
+        <div class="card">
+            <div class="counter-title">اِستغفِرْ وتَصدقْ بأجرِك لها</div>
+            <div class="counter-display" id="counter">0</div>
+            <button class="btn-click" id="clickBtn" onclick="incrementCounter()">استغفر الله</button>
+            <br>
+            <button class="btn-reset" onclick="resetCounter()">إعادة ضبط العداد الخاص بك</button>
+        </div>
+
+        <div class="card">
+            <div class="counter-title">دعاء للمتوفية منال ماهر</div>
+            <div class="dua-box" id="duaText">اللهم اغفر لها وارحمها وعافها واعف عنها وأكرم نزلها.</div>
+            <button class="btn-secondary" onclick="generateDua()">دعاء آخر</button>
+        </div>
+
+        <div class="card" style="padding: 20px 10px;">
+            <div class="counter-title" style="margin-bottom: 10px;">انشر الموقع لتشارك في الأجر</div>
+            <p class="intro-text" style="font-size: 0.9rem; margin-bottom: 15px;">الدال على الخير كفاعله، ساهم في نشر الرابط ليكون صدقة جارية مستمرة.</p>
+            <div class="share-container">
+                <button class="btn-share btn-whatsapp" onclick="shareWhatsapp()">
+                    واتساب
+                </button>
+                <button class="btn-share btn-copy" id="copyBtn" onclick="copyLink()">
+                    نسخ الرابط
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>اللهم تقبل هذا العمل خالصاً لوجهك الكريم وعوضها بالجنة يا رب العالمين.</p>
+    </footer>
+
+    <script>
+        const duas = [
+            "اللهم اغفر لـ منال ماهر وارحمها وعافها واعف عنها وأكرم نزلها ووسع مدخلها.",
+            "اللهم اجعل قبرها روضة من رياض الجنة ولا تجعله حفرة من حفر النيران.",
+            "اللهم أنزل على قبرها الضياء والنور والفسحة والسرور وجازها بالحسنات إحساناً.",
+            "اللهم إن كانت محسنة فزد في حسناتها، وإن كانت مسيئة فتجاوز عن سيئاتها يا رب.",
+            "اللهم يمن كتابها ويسر حسابها وثقل بالحسنات ميزانها وثبت على الصراط أقدامها.",
+            "اللهم املأ قبرها بالرضا والنور والفسحة والسرور واجمعنا بها في جنات النعيم.",
+            "اللهم ارزقها الفردوس الأعلى من الجنة بدون حساب ولا سابق عذاب.",
+            "اللهم إنها في ذمتك وحبل جوارك، فقها فتنة القبر وعذاب النار وأنت أهل الوفاء والحق."
+        ];
+
+        let count = parseInt(localStorage.getItem('istighfarCount')) || 0;
+        const counterDisplay = document.getElementById('counter');
+        const clickBtn = document.getElementById('clickBtn');
+        counterDisplay.innerText = count;
+
+        function incrementCounter() {
+            count++;
+            counterDisplay.innerText = count;
+            localStorage.setItem('istighfarCount', count);
+            
+            counterDisplay.classList.add('pulse-effect');
+            setTimeout(() => {
+                counterDisplay.classList.remove('pulse-effect');
+            }, 300);
+        }
+
+        function resetCounter() {
+            if (confirm("هل تريد إعادة العداد إلى الصفر؟")) {
+                count = 0;
+                counterDisplay.innerText = count;
+                localStorage.setItem('istighfarCount', count);
+            }
+        }
+
+        function generateDua() {
+            const duaTextEl = document.getElementById('duaText');
+            const currentIndex = duas.indexOf(duaTextEl.innerText);
+            let randomIndex;
+            
+            
+            do {
+                randomIndex = Math.floor(Math.random() * duas.length);
+            } while (randomIndex === currentIndex);
+
+            duaTextEl.style.opacity = 0;
+            setTimeout(() => {
+                duaTextEl.innerText = duas[randomIndex];
+                duaTextEl.style.opacity = 1;
+            }, 200);
+        }
+
+        function shareWhatsapp() {
+            const text = encodeURIComponent(`صدقة جارية للمرحومة بإذن الله "منال ماهر" - شاركنا الاستغفار والدعاء لها عبر الرابط التالي: ${window.location.href}`);
+            window.open(`https://api.whatsapp.com/send?text=${text}`, '_blank');
+        }
+
+        
+        function copyLink() {
+            const tempInput = document.createElement('input');
+            tempInput.value = window.location.href;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyBtn = document.getElementById('copyBtn');
+            const originalText = copyBtn.innerText;
+            copyBtn.innerText = "تم النسخ ✓";
+            copyBtn.style.backgroundColor = "#2c5e43";
+            copyBtn.style.color = "white";
+
+            setTimeout(() => {
+                copyBtn.innerText = originalText;
+                copyBtn.style.backgroundColor = "#eaeaea";
+                copyBtn.style.color = "#333";
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
